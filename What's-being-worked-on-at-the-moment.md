@@ -1,3 +1,3 @@
 # **What's being worked on at the moment**
 
-**Draconicfae:** Testing Phantombot in preparation for channel launch.
+**Draconicfae:** Install and run sogebot to learn more about the "alert" functionality
